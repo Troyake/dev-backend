@@ -9,7 +9,7 @@ import PyPDF2
 from PyPDF2.errors import PdfReadError
 
 def ler_pdf(caminho_arquivo):
-    texto_primera_pagina = None  # Inicializa a variável
+    texto_primera_pagina = None 
     try:
         with open(caminho_arquivo, 'rb') as arquivo_pdf:
             pdf = PyPDF2.PdfReader(arquivo_pdf)
